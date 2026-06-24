@@ -94,18 +94,6 @@ heart_disease_prediction/
 ├── notebooks/
 │   └── heartdisease_prediction.ipynb  # Exploratory notebook
 │
-├── src/
-│   ├── train.py                   # End-to-end training pipeline
-│   └── predict.py                 # CLI inference script
-│
-├── models/
-│   ├── logistic_regression.pkl    # Saved trained model
-│   └── scaler.pkl                 # Saved StandardScaler
-│
-├── outputs/
-│   ├── confusion_matrix.png       # Confusion matrix plot
-│   └── roc_curve.png              # ROC-AUC curve plot
-│
 ├── requirements.txt
 ├── .gitignore
 └── README.md
